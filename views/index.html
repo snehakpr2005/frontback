@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Products House</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            color: #444;
+        }
+
+        /* Navbar */
+        nav {
+            background-color: #333;
+            padding: 10px 0;
+            margin-bottom: 20px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 10px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 15px;
+            transition: background 0.3s;
+        }
+
+        nav ul li a:hover,
+        nav ul li a.active {
+            background-color: #555;
+            border-radius: 5px;
+        }
+
+        /* Page content */
+        main {
+            text-align: center;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-top: 20px;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Products House!!!!!</h1>    
+
+    <nav>
+        <ul>
+            <li><a href="/" class="active">Home</a></li>
+        </ul>
+
+        <ul>
+            <li><a href="/products">View Products</a></li>
+            <li><a href="/users">View Users</a></li>
+        </ul>
+
+        <ul>
+            <li><a href="/products/addProduct">Add a New Product</a></li>
+            <li><a href="/users/addUser">Add a New User</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Home Page</h2>
+        <p>Welcome to the Products House application. Use the navigation above to view or add products and users.</p>
+    </main>
+</body>
+</html>
